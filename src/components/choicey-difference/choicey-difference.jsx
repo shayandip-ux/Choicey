@@ -1,10 +1,15 @@
+import differenceOne from "../../assets/choicey-difference-1.png";
+import differenceTwo from "../../assets/choicey-difference-2.png";
+import differenceThree from "../../assets/choicey-difference-3.png";
+import differenceFour from "../../assets/choicey-difference-4.png";
+import differenceFive from "../../assets/choicey-difference-5.png";
 import "./choicey-difference.css";
 // import sliderShape from "../../assets/slider-shape-1.webp";
 
 const steps = [
   {
     number: "1",
-    image: "src/assets/choicey-difference-1.png",
+    image: differenceOne,
     title: (
       <>
         Tell Us What
@@ -16,7 +21,7 @@ const steps = [
   },
   {
     number: "2",
-    image: "src/assets/choicey-difference-2.png",
+    image: differenceTwo,
     title: (
       <>
         We Compare
@@ -30,7 +35,7 @@ const steps = [
   },
   {
     number: "3",
-    image: "src/assets/choicey-difference-3.png",
+    image: differenceThree,
     title: (
       <>
         Speak To a
@@ -42,7 +47,7 @@ const steps = [
   },
   {
     number: "4",
-    image: "src/assets/choicey-difference-4.png",
+    image: differenceFour,
     title: (
       <>
         Honest Advice,
@@ -54,7 +59,7 @@ const steps = [
   },
   {
     number: "5",
-    image: "src/assets/choicey-difference-5.png",
+    image: differenceFive,
     title: (
       <>
         Switch (Only If

@@ -1,4 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import customerOne from "../../assets/customer-1.svg";
+import customerTwo from "../../assets/customer-2.svg";
+import customerThree from "../../assets/customer-3.svg";
+import customerFour from "../../assets/customer-4.svg";
+import doctorImage from "../../assets/friendly-doctor-transparent.gif";
+import googleLogo from "../../assets/google.png";
 import "./testimonial.css";
 
 const reviews = [
@@ -7,7 +13,7 @@ const reviews = [
     name: "Matthew Parker",
     location: "Sydney, NSW",
     avatar: "MP",
-    image: "src/assets/customer-1.svg",
+    image: customerOne,
     date: "2 weeks ago",
     review: "I'm so glad I switched to Choicey. The team explained everything clearly and helped me find a great policy.",
   },
@@ -16,7 +22,7 @@ const reviews = [
     name: "Jane Paul",
     location: "Melbourne, VIC",
     avatar: "JP",
-    image: "src/assets/customer-2.svg",
+    image: customerTwo,
     date: "3 weeks ago",
     review: "Choicey made it so easy to compare and choose the right health cover for my family.",
   },
@@ -25,7 +31,7 @@ const reviews = [
     name: "Dot Sharp",
     location: "Brisbane, QLD",
     avatar: "DS",
-    image: "src/assets/customer-3.svg",
+    image: customerThree,
     date: "1 month ago",
     review: "The process was simple and stress-free. I got excellent cover at a better price.",
   },
@@ -34,7 +40,7 @@ const reviews = [
     name: "Kylie Petteit",
     location: "Perth, WA",
     avatar: "KP",
-    image: "src/assets/customer-4.svg",
+    image: customerFour,
     date: "1 month ago",
     review: "Everyone was friendly, informative and helpful. I would definitely recommend Choicey.",
   },
@@ -43,7 +49,7 @@ const reviews = [
     name: "Michael Brown",
     location: "Adelaide, SA",
     avatar: "MB",
-    image: "src/assets/customer-2.svg",
+    image: customerTwo,
     date: "2 months ago",
     review: "The team helped me understand my options and find health insurance that suited my needs.",
   },
@@ -151,7 +157,7 @@ function Testimonial() {
               <span>Doctor Illustration</span>
               <small>Add your image here</small>
             </div> */}
-            <img src="src/assets/friendly-doctor-transparent.gif"></img>
+            <img src={doctorImage} alt="" />
           </div>
 
           <div className="testimonial__heading-content">
@@ -171,7 +177,7 @@ function Testimonial() {
               {/* <GoogleLogo />
 
               <strong>EXCELLENT</strong> */}
-              <img src="src/assets/google.png"></img>
+              <img src={googleLogo} alt="Google" />
               <div className="testimonial__stars" aria-label="5 out of 5 stars">
                 ★★★★★
               </div>

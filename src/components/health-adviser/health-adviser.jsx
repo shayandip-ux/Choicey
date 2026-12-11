@@ -1,3 +1,4 @@
+import supportCenter from "../../assets/support-center-fingertips.gif";
 import "./health-adviser.css";
 
 function HealthAdviser() {
@@ -31,7 +32,7 @@ function HealthAdviser() {
             {/* Illustration Image Placeholder */}
 
             <div className="health-adviser__illustration">
-              <img src="src/assets/support-center-fingertips.gif" alt="Choicey Health Adviser" className="health-adviser__illustration-img" />
+              <img src={supportCenter} alt="Choicey Health Adviser" className="health-adviser__illustration-img" />
             </div>
           </div>
 

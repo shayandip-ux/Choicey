@@ -10,6 +10,12 @@ import cartoonSix from "../../assets/cartoon-6.png";
 import facebookIcon from "../../assets/facebook-app-symbol.png";
 import tiktokIcon from "../../assets/tik-tok.png";
 import instagramIcon from "../../assets/instagram.png";
+import customerOne from "../../assets/customer-1.svg";
+import customerTwo from "../../assets/customer-2.svg";
+import customerThree from "../../assets/customer-3.svg";
+import customerFour from "../../assets/customer-4.svg";
+import googleLogo from "../../assets/google.png";
+import reviewStars from "../../assets/star.png";
 import "./banner.css";
 
 function Banner({ onEntranceComplete }) {
@@ -94,10 +100,10 @@ function Banner({ onEntranceComplete }) {
           <div className="banner-trust">
             <div className="trust-proof">
               <div className="trust-avatar-stack" aria-hidden="true">
-                <img className="trust-avatar-placeholder" src="src/assets/customer-1.svg"></img>
-                <img className="trust-avatar-placeholder" src="src/assets/customer-2.svg"></img>
-                <img className="trust-avatar-placeholder" src="src/assets/customer-3.svg"></img>
-                <img className="trust-avatar-placeholder" src="src/assets/customer-4.svg"></img>
+                <img className="trust-avatar-placeholder" src={customerOne} alt="" />
+                <img className="trust-avatar-placeholder" src={customerTwo} alt="" />
+                <img className="trust-avatar-placeholder" src={customerThree} alt="" />
+                <img className="trust-avatar-placeholder" src={customerFour} alt="" />
               </div>
 
               <div className="trust-proof-copy">
@@ -113,10 +119,10 @@ function Banner({ onEntranceComplete }) {
                     G
                   </span> */}
 
-                  <img src="src/assets/google.png" className="w-25"></img>
+                  <img src={googleLogo} className="w-25" alt="Google" />
                 </span>
                 <span className="trust-google-stars" role="img" aria-label="5-star Google reviews">
-                  <img src="src/assets/star.png" className="w-[100px]"></img>
+                  <img src={reviewStars} className="w-[100px]" alt="5 stars" />
                 </span>
               </div>
             </div>

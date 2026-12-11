@@ -1,4 +1,5 @@
 import { useState } from "react";
+import faqImage from "../../assets/health-insurance-faq.gif";
 import "./faq.css";
 
 const faqs = [
@@ -94,7 +95,7 @@ function Faq() {
 
                 <small>Replace this placeholder with your Choicey illustration.</small>
               </div> */}
-              <img src="src/assets/health-insurance-faq.gif"></img>
+              <img src={faqImage} alt="" />
             </div>
 
             {/* <div className="faq__image-caption">

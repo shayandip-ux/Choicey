@@ -1,4 +1,7 @@
 import logo from "../../assets/choicey-logo.webp";
+import groupCaring from "../../assets/group-caring.png";
+import orangeShield from "../../assets/orange-shield.png";
+import codeOfConduct from "../../assets/imgpsh_fullsize_anim.webp";
 import "./footer.css";
 
 const quickLinks = [
@@ -80,7 +83,7 @@ function SocialIcon({ type }) {
 function Footer() {
   return (
     <footer className="footer">
-      <img src="src/assets/group-caring.png" className="group_imgdesign"></img>
+      <img src={groupCaring} className="group_imgdesign" alt="" />
       {/* ==================================
           MAIN FOOTER
       ================================== */}
@@ -95,7 +98,7 @@ function Footer() {
             {/* Left Disclaimer Image Placeholder */}
 
             <div className="footer__disclaimer-image">
-              <img src="src/assets/orange-shield.png" alt="Disclaimer" />
+              <img src={orangeShield} alt="Disclaimer" />
             </div>
 
             {/* Disclaimer Content */}
@@ -111,7 +114,7 @@ function Footer() {
             {/* Right Accreditation Image Placeholder */}
 
             <div className="footer__accreditation">
-              <img src="src/assets/imgpsh_fullsize_anim.webp" alt="Private Health Insurance Intermediaries Code of Conduct" />
+              <img src={codeOfConduct} alt="Private Health Insurance Intermediaries Code of Conduct" />
             </div>
           </div>
         </div>

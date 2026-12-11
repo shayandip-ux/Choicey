@@ -1,3 +1,4 @@
+import healthInsuranceImage from "../../assets/health-insurance-transparent.gif";
 import "./compare-health-insurance.css";
 
 function CompareHealthInsurance() {
@@ -53,7 +54,7 @@ function CompareHealthInsurance() {
         {/* RIGHT IMAGE */}
         <div className="compare-health__visual">
           {/* Replace this image path with your own image */}
-          <img src="src/assets/health-insurance-transparent.gif" alt="Compare health insurance with Choicey" className="compare-health__image" />
+          <img src={healthInsuranceImage} alt="Compare health insurance with Choicey" className="compare-health__image" />
         </div>
       </div>
     </section>

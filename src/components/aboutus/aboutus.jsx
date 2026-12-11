@@ -1,3 +1,10 @@
+import customerService from "../../assets/customer-service.svg";
+import agent from "../../assets/agent.svg";
+import world from "../../assets/world.svg";
+import happyFamily from "../../assets/Happy-Family.png";
+import friendlyAdvisor from "../../assets/Friendly-Advisor.png";
+import smileCouple from "../../assets/Smile-Couple.png";
+import aboutShape from "../../assets/about-2-shape.webp";
 import "./aboutus.css";
 
 function AboutUs() {
@@ -21,7 +28,7 @@ function AboutUs() {
             {/* FEATURE 1 */}
             <div className="about-feature feature-orange">
               <div className="feature-icon">
-                <img src="src/assets/customer-service.svg"></img>
+                <img src={customerService} alt="" />
               </div>
 
               <strong>Best Support</strong>
@@ -30,7 +37,7 @@ function AboutUs() {
             {/* FEATURE 2 */}
             <div className="about-feature feature-blue">
               <div className="feature-icon">
-                <img src="src/assets/agent.svg"></img>
+                <img src={agent} alt="" />
               </div>
 
               <strong>Expert Agent</strong>
@@ -39,7 +46,7 @@ function AboutUs() {
             {/* FEATURE 3 */}
             <div className="about-feature feature-orange">
               <div className="feature-icon">
-                <img src="src/assets/world.svg"></img>
+                <img src={world} alt="" />
               </div>
 
               <strong>Best In World</strong>
@@ -64,19 +71,19 @@ function AboutUs() {
           {/* IMAGE 1 - TOP LEFT */}
 
           <div className="about-image image-one">
-            <img src="src/assets/Happy-Family.png"></img>
+            <img src={happyFamily} alt="" />
           </div>
 
           {/* IMAGE 2 - TOP RIGHT */}
 
           <div className="about-image image-two">
-            <img src="src/assets/Friendly-Advisor.png"></img>
+            <img src={friendlyAdvisor} alt="" />
           </div>
 
           {/* IMAGE 3 - BOTTOM RIGHT */}
 
           <div className="about-image image-three">
-            <img src="src/assets/Smile-Couple.png"></img>
+            <img src={smileCouple} alt="" />
           </div>
 
           {/* EXPERIENCE BADGE */}
@@ -90,7 +97,7 @@ function AboutUs() {
           {/* DECORATIVE SHAPE */}
 
           <div className="about-decoration">
-            <img src="src/assets/about-2-shape.webp"></img>
+            <img src={aboutShape} alt="" />
           </div>
         </div>
       </div>

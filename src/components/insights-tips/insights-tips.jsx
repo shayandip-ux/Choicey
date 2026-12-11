@@ -2,13 +2,16 @@ import "./insights-tips.css";
 import toothIcon from "../../assets/tooth.png";
 import insuranceIcon from "../../assets/insurance.png";
 import familyIcon from "../../assets/family.png";
+import modernDental from "../../assets/modern-dental.png";
+import growingHealth from "../../assets/growing-health.png";
+import gentleMaternity from "../../assets/gentle-maternity.png";
 
 const articles = [
   {
     id: 1,
     category: "DENTAL COVER",
     icon: toothIcon,
-    image: "src/assets/modern-dental.png",
+    image: modernDental,
     title: "Understanding Extras Cover: What’s Included and Is It Worth It?",
     date: "May 23, 2025",
     description: "especially extras cover. Extras cover, also known as ancillary or general treatment cover, can be a valuable addition to your",
@@ -18,7 +21,7 @@ const articles = [
     id: 2,
     category: "HEALTH INSURANCE",
     icon: insuranceIcon,
-    image: "src/assets/growing-health.png",
+    image: growingHealth,
     title: "Is Private Health Insurance a Worthwhile Investment?",
     date: "May 23, 2025",
     description: "Assessing the decision to invest in private health insurance can be a challenging undertaking, as it involves careful consideration of",
@@ -28,7 +31,7 @@ const articles = [
     id: 3,
     category: "FAMILY COVER",
     icon: familyIcon,
-    image: "src/assets/gentle-maternity.png",
+    image: gentleMaternity,
     title: "Guide to navigating pregnancy waiting period traps",
     date: "May 21, 2025",
     description: "Managing health insurance can be especially difficult when you are preparing to start a family. It is essential to have",

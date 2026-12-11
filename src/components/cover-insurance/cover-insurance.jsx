@@ -1,10 +1,14 @@
+import coverSingle from "../../assets/cover-single.png";
+import coverCouple from "../../assets/cover-couple.png";
+import coverFamily from "../../assets/cover-family.png";
+import coverSingleParent from "../../assets/cover-single-parent.png";
 import "./cover-insurance.css";
 
 const coverOptions = [
   {
     id: "Myself",
     title: "Myself",
-    image: "src/assets/cover-single.png",
+    image: coverSingle,
     description: "Flexible, affordable cover for your individual health needs.",
     features: ["Hospital & extras options", "Preventive care benefits", "A range of leading health funds"],
     theme: "mint",
@@ -12,7 +16,7 @@ const coverOptions = [
   {
     id: "My partner and I",
     title: "My partner and I",
-    image: "src/assets/cover-couple.png",
+    image: coverCouple,
     description: "Comprehensive cover for you and your partner.",
     features: ["Shared hospital & extras cover", "Better value with combined cover", "Options from major health funds"],
     theme: "peach",
@@ -20,7 +24,7 @@ const coverOptions = [
   {
     id: "My family",
     title: "My family",
-    image: "src/assets/cover-family.png",
+    image: coverFamily,
     description: "Complete cover to keep your whole family healthier and protected.",
     features: ["Cover for you, your partner and kids", "Hospital, extras & dental options", "Family-friendly health fund choices"],
     theme: "blue",
@@ -28,7 +32,7 @@ const coverOptions = [
   {
     id: "Single parent family",
     title: "Single parent family",
-    image: "src/assets/cover-single-parent.png",
+    image: coverSingleParent,
     description: "Supportive, flexible cover for you and your child/children.",
     features: ["Hospital & extras cover", "Options to suit your budget", "Access to trusted health funds"],
     theme: "cream",

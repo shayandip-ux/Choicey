@@ -2,7 +2,7 @@
   width: 100%;
   overflow: hidden;
   padding: 0 24px;
-  background: #f9faff url(/src/assets/breadcrumb-banner-new.png);
+  background: #f9faff url("../../assets/breadcrumb-banner-new.png");
   background-size: cover;
   background-position: bottom;
   background-repeat: no-repeat;

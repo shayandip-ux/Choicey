@@ -3,7 +3,7 @@ import "./scroll-progress.css";
 
 function ScrollProgress() {
   const [progress, setProgress] = useState(0);
-  const [isAtBottom, setIsAtBottom] = useState(false);
+  const [showScrollToTop, setShowScrollToTop] = useState(false);
 
   useEffect(() => {
     let animationFrame = 0;
@@ -15,13 +15,15 @@ function ScrollProgress() {
 
       animationFrame = window.requestAnimationFrame(() => {
         const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const nextProgress =
-          scrollableHeight > 0
-            ? Math.round((window.scrollY / scrollableHeight) * 100)
+        const isAtPageBottom = scrollableHeight > 0 && window.scrollY >= scrollableHeight - 1;
+        const nextProgress = isAtPageBottom
+          ? 100
+          : scrollableHeight > 0
+            ? Math.floor((window.scrollY / scrollableHeight) * 100)
             : 0;
 
         setProgress(Math.min(100, Math.max(0, nextProgress)));
-        setIsAtBottom(scrollableHeight > 0 && window.scrollY >= scrollableHeight - 1);
+        setShowScrollToTop(isAtPageBottom);
         animationFrame = 0;
       });
     };
@@ -39,13 +41,9 @@ function ScrollProgress() {
     };
   }, []);
 
-  if (progress === 0) {
-    return null;
-  }
-
   return (
     <>
-      {isAtBottom && (
+      {showScrollToTop && (
         <button
           className="scroll-progress__top"
           type="button"

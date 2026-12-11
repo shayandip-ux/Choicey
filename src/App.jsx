@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import PageLoader from "./components/page-loader/page-loader.jsx";
+import ScrollProgress from "./components/scroll-progress/scroll-progress.jsx";
 import HomePage from "./pages/home/HomePage.jsx";
 import QuizPage from "./pages/quiz/QuizPage.jsx";
 
@@ -107,6 +108,7 @@ function App() {
       <div className={`app-content ${isLoading ? "app-content--loading" : "app-content--ready"}`}>
         {isQuizPage ? <QuizPage isLoading={isLoading} /> : <HomePage isLoading={isLoading} />}
       </div>
+      {!isQuizPage && <ScrollProgress />}
     </>
   );
 }

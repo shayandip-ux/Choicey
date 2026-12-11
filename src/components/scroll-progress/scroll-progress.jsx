@@ -3,6 +3,7 @@ import "./scroll-progress.css";
 
 function ScrollProgress() {
   const [progress, setProgress] = useState(0);
+  const [hasScrolled, setHasScrolled] = useState(false);
   const [showScrollToTop, setShowScrollToTop] = useState(false);
 
   useEffect(() => {
@@ -23,6 +24,7 @@ function ScrollProgress() {
             : 0;
 
         setProgress(Math.min(100, Math.max(0, nextProgress)));
+        setHasScrolled(window.scrollY > 0);
         setShowScrollToTop(isAtPageBottom);
         animationFrame = 0;
       });
@@ -40,6 +42,10 @@ function ScrollProgress() {
       }
     };
   }, []);
+
+  if (!hasScrolled) {
+    return null;
+  }
 
   return (
     <>

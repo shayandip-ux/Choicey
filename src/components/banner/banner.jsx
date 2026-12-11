@@ -66,7 +66,8 @@ function Banner({ onEntranceComplete }) {
 
           {/* BUTTONS */}
           <div className="banner-buttons">
-            <a href="/quiz" className="banner-btn banner-btn-primary">
+            {/* <a href="/quiz" className="banner-btn banner-btn-primary"> */}
+            <a href="#" className="banner-btn banner-btn-primary">
               Compare Now
               <svg viewBox="0 0 24 24" fill="none">
                 <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

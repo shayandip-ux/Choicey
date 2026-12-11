@@ -12,7 +12,6 @@ import Faq from "../../components/faq/faq.jsx";
 import HealthAdviser from "../../components/health-adviser/health-adviser.jsx";
 import Footer from "../../components/footer/footer.jsx";
 import ScrollReveal from "../../components/scrollreveal/scrollreveal.jsx";
-import ScrollProgress from "../../components/scroll-progress/scroll-progress.jsx";
 
 function HomePage({ isLoading }) {
   const [isBannerAnimationComplete, setIsBannerAnimationComplete] = useState(() =>
@@ -75,7 +74,6 @@ function HomePage({ isLoading }) {
       <ScrollReveal enabled={!isLoading}>
         <Footer />
       </ScrollReveal>
-      <ScrollProgress />
     </>
   );
 }

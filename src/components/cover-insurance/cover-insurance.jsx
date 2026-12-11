@@ -94,7 +94,7 @@ function CoverInsurance() {
                 </ul>
 
                 {/* BUTTON */}
-                <a href="/quiz" className="cover-card__button" aria-label={`Select ${option.title} cover`}>
+                <a href="#" className="cover-card__button" aria-label={`Select ${option.title} cover`}>
                   Select Cover
                   <svg viewBox="0 0 24 24" fill="none">
                     <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />

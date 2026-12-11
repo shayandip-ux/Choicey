@@ -1,0 +1,617 @@
+/* =========================================
+   COVER INSURANCE SECTION
+========================================= */
+
+.cover-insurance {
+  position: relative;
+  width: 100%;
+  padding: 90px 30px 70px;
+  overflow: hidden;
+  background-image: url("../../assets/support-background.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* =========================================
+   BACKGROUND DECORATIONS
+========================================= */
+
+.cover-decoration {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: 50%;
+  background: rgba(183, 243, 218, 0.18);
+  filter: blur(2px);
+}
+
+.cover-decoration-left {
+  width: 350px;
+  height: 350px;
+  top: -180px;
+  left: -150px;
+}
+
+.cover-decoration-right {
+  width: 400px;
+  height: 400px;
+  bottom: -230px;
+  right: -150px;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.cover-insurance__container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.cover-insurance__header {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+/* BADGE */
+
+.cover-insurance__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 23px;
+  border-radius: 50px;
+  background: rgba(255, 235, 224, 0.85);
+  border: 1px solid rgba(245, 135, 94, 0.15);
+  color: #ef9871;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.badge-icon {
+  font-size: 21px;
+  line-height: 1;
+}
+
+/* HEADING */
+
+.cover-insurance__title {
+  position: relative;
+  margin: 0;
+  color: #071d30;
+  font-size: clamp(38px, 4.2vw, 60px);
+  font-weight: 850;
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.cover-insurance__title span {
+  color: #ef9871;
+}
+
+/* ORANGE UNDERLINE */
+
+.cover-title-underline {
+  width: 145px;
+  height: 7px;
+  margin: 10px auto 18px;
+  border-top: 5px solid #f68f69;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+  display: none;
+}
+
+/* SUBTITLE */
+
+.cover-insurance__subtitle {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #526574;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
+  padding: 13px 0px 0px 0px;
+}
+
+/* =========================================
+   CARD GRID
+========================================= */
+
+.cover-insurance__grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 22px;
+
+  width: 100%;
+  align-items: stretch;
+}
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.cover-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  translate: 42px 0;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.9);
+
+  background: rgba(255, 255, 255, 0.66);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 12px 35px rgba(26, 73, 65, 0.07),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.65);
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+
+  box-sizing: border-box;
+}
+
+.scroll-reveal--visible .cover-insurance__grid .cover-card {
+  opacity: 1;
+  translate: 0 0;
+  transition:
+    opacity 900ms ease var(--cover-card-entry-delay, 0ms),
+    translate 900ms cubic-bezier(0.22, 1, 0.36, 1) var(--cover-card-entry-delay, 0ms),
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.scroll-reveal--visible .cover-insurance__grid .cover-card:nth-child(1) {
+  --cover-card-entry-delay: 0ms;
+}
+
+.scroll-reveal--visible .cover-insurance__grid .cover-card:nth-child(2) {
+  --cover-card-entry-delay: 500ms;
+}
+
+.scroll-reveal--visible .cover-insurance__grid .cover-card:nth-child(3) {
+  --cover-card-entry-delay: 1000ms;
+}
+
+.scroll-reveal--visible .cover-insurance__grid .cover-card:nth-child(4) {
+  --cover-card-entry-delay: 1500ms;
+}
+
+/* CARD HOVER */
+
+.cover-card:hover {
+  transform: translateY(-12px);
+
+  box-shadow:
+    0 25px 55px rgba(26, 73, 65, 0.14),
+    0 8px 20px rgba(26, 73, 65, 0.06),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+
+  border-color: rgba(255, 255, 255, 1);
+}
+
+/* =========================================
+   INDIVIDUAL CARD BACKGROUNDS
+========================================= */
+
+.cover-card--mint {
+  background: linear-gradient(145deg, rgba(222, 249, 241, 0.94), rgba(237, 253, 249, 0.9));
+}
+
+.cover-card--peach {
+  background: linear-gradient(145deg, rgba(255, 235, 226, 0.95), rgba(255, 246, 242, 0.92));
+}
+
+.cover-card--blue {
+  background: linear-gradient(145deg, rgba(224, 244, 255, 0.95), rgba(240, 250, 255, 0.92));
+}
+
+.cover-card--cream {
+  background: linear-gradient(145deg, rgba(255, 244, 224, 0.95), rgba(255, 250, 241, 0.92));
+}
+
+/* =========================================
+   CARD IMAGE
+========================================= */
+
+.cover-card__image-wrapper {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 12px 0;
+  box-sizing: border-box;
+}
+
+.cover-card__image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 22px 22px 12px 12px;
+
+  transition: transform 0.5s ease;
+}
+
+.cover-card:hover .cover-card__image {
+  transform: scale(1.045);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.cover-card__content {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+
+  padding: 20px 25px 28px;
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* CARD TITLE */
+
+.cover-card__title {
+  margin: 0 0 12px;
+
+  color: #102b42;
+
+  font-size: clamp(22px, 1.7vw, 28px);
+  font-weight: 850;
+
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+}
+
+/* DESCRIPTION */
+
+.cover-card__description {
+  min-height: 58px;
+
+  margin: 0 0 22px;
+
+  color: #334b60;
+
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.6;
+}
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.cover-card__features {
+  list-style: none;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 13px;
+
+  padding: 0;
+  margin: 0 0 28px;
+
+  text-align: left;
+}
+
+.cover-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #000;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* CHECK ICON */
+
+.feature-check {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 21px;
+  height: 21px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #2eb69a;
+  color: #fff;
+
+  margin-top: 1px;
+}
+
+.feature-check svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* =========================================
+   CARD BUTTON
+========================================= */
+
+.cover-card__button {
+  width: 100%;
+  min-height: 53px;
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #24b69a, #00a7298f);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 7px 18px rgba(20, 167, 139, 0.16);
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.cover-card__button svg {
+  width: 22px;
+  height: 22px;
+
+  transition: transform 0.3s ease;
+}
+
+.cover-card__button:hover {
+  background: linear-gradient(135deg, #079b83, #087c70);
+
+  color: #fff;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(20, 167, 139, 0.25);
+}
+
+.cover-card__button:hover svg {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1440px) {
+  .cover-insurance {
+    padding: 80px 35px 90px;
+  }
+
+  .cover-insurance__grid {
+    gap: 18px;
+  }
+
+  .cover-card__content {
+    padding: 18px 19px 25px;
+  }
+
+  .cover-card__image-wrapper {
+    height: 185px;
+  }
+
+  .cover-card__description {
+    font-size: 15px;
+  }
+
+  .cover-card__features li {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .cover-insurance {
+    padding: 75px 35px;
+  }
+
+  .cover-insurance__header {
+    margin-bottom: 40px;
+  }
+
+  .cover-insurance__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .cover-card__image-wrapper {
+    height: 220px;
+  }
+
+  .cover-card__content {
+    padding: 22px 28px 28px;
+  }
+
+  .cover-card__title {
+    font-size: 26px;
+  }
+
+  .cover-card__description {
+    font-size: 16px;
+  }
+
+  .cover-card__features li {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .cover-insurance {
+    padding: 60px 20px;
+  }
+
+  .cover-insurance__header {
+    margin-bottom: 35px;
+  }
+
+  .cover-insurance__badge {
+    padding: 9px 17px;
+    font-size: 12px;
+    margin-bottom: 18px;
+  }
+
+  .cover-insurance__title {
+    font-size: clamp(32px, 8vw, 42px);
+    letter-spacing: -1.3px;
+  }
+
+  .cover-title-underline {
+    width: 110px;
+    margin: 8px auto 14px;
+  }
+
+  .cover-insurance__subtitle {
+    font-size: 15px;
+    line-height: 1.6;
+    padding: 0 5px;
+  }
+
+  .cover-insurance__grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+
+    max-width: 430px;
+    margin: 0 auto;
+  }
+
+  .cover-card {
+    border-radius: 25px;
+  }
+
+  .cover-card__image-wrapper {
+    height: 220px;
+  }
+
+  .cover-card__content {
+    padding: 20px 25px 25px;
+  }
+
+  .cover-card__title {
+    font-size: 25px;
+  }
+
+  .cover-card__description {
+    min-height: auto;
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .cover-card__features {
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  .cover-card__features li {
+    font-size: 14px;
+  }
+
+  .cover-card__button {
+    min-height: 52px;
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .cover-insurance {
+    padding: 48px 15px;
+  }
+
+  .cover-insurance__title {
+    font-size: 30px;
+  }
+
+  .cover-card__image-wrapper {
+    height: 190px;
+  }
+
+  .cover-card__content {
+    padding: 18px 18px 22px;
+  }
+
+  .cover-card__title {
+    font-size: 23px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-card,
+  .cover-card__image,
+  .cover-card__button,
+  .cover-card__button svg {
+    transition: none;
+  }
+
+  .cover-card {
+    opacity: 1;
+    translate: none;
+  }
+
+  .scroll-reveal--visible .cover-insurance__grid .cover-card {
+    transition: none;
+  }
+
+  .cover-card:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,98 @@
+.scroll-progress {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(#00a729 var(--scroll-progress), #e2eee7 0);
+  box-shadow: 0 5px 18px rgba(7, 29, 48, 0.18);
+  animation: scroll-progress-appear 180ms ease-out;
+}
+
+.scroll-progress__top {
+  position: fixed;
+  right: 29px;
+  bottom: 94px;
+  z-index: 1000;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d5e9dd;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #008c2d;
+  box-shadow: 0 5px 18px rgba(7, 29, 48, 0.16);
+  cursor: pointer;
+  animation: scroll-progress-appear 180ms ease-out;
+}
+
+.scroll-progress__top:hover {
+  background: #e8f8f0;
+}
+
+.scroll-progress__top:focus-visible {
+  outline: 3px solid rgba(0, 140, 45, 0.35);
+  outline-offset: 3px;
+}
+
+.scroll-progress__top svg {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.scroll-progress::before {
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  background: #ffffff;
+  content: "";
+}
+
+.scroll-progress span {
+  position: relative;
+  color: #071d30;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@keyframes scroll-progress-appear {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .scroll-progress {
+    right: 16px;
+    bottom: 16px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .scroll-progress__top {
+    right: 18px;
+    bottom: 80px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-progress,
+  .scroll-progress__top {
+    animation: none;
+  }
+}

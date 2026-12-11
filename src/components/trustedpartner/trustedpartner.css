@@ -1,0 +1,526 @@
+/* =========================================
+   TRUSTED PARTNER SECTION
+========================================= */
+
+.trusted-partner {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 65px 0 75px;
+  background-image: url("../../assets/trusted-partner-background.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.trusted-partner * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADING SECTION
+========================================= */
+
+.trusted-heading {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto 45px;
+
+  padding: 0 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+/* =========================================
+   TOP LABEL
+========================================= */
+
+.trusted-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-bottom: 15px;
+}
+
+.label-line {
+  width: 36px;
+  height: 1px;
+
+  background: #f58252;
+}
+
+.label-text {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 30px;
+  border-radius: 30px;
+  background: #fff0e8;
+  color: #ed6135;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+/* =========================================
+   MAIN HEADING
+========================================= */
+
+.trusted-title {
+  position: relative;
+
+  margin: 0;
+
+  color: #10263a;
+
+  font-size: clamp(30px, 3vw, 43px);
+
+  font-weight: 850;
+
+  line-height: 1.2;
+
+  letter-spacing: -1.5px;
+}
+
+/* Orange underline */
+
+.trusted-title::after {
+  content: "";
+  position: absolute;
+  background-image: url(/src/assets/free-quote-shape-2.webp);
+  width: 100%;
+  height: 118px;
+  right: -96%;
+  bottom: 0px;
+  background-repeat: no-repeat;
+  z-index: 999;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.trusted-description {
+  max-width: 750px;
+  margin: 30px 0 0;
+  color: #284557;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* =========================================
+   SLIDER MAIN CONTAINER
+========================================= */
+
+.trusted-slider {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  /* overflow: hidden; */
+}
+
+/* =========================================
+   MARQUEE ROW
+========================================= */
+
+.partner-marquee {
+  width: 100%;
+  /* overflow: hidden; */
+  position: relative;
+}
+
+/* =========================================
+   SLIDING TRACK
+========================================= */
+
+.partner-track {
+  display: flex;
+
+  width: max-content;
+
+  animation: partnerSlideLeft 42s linear infinite;
+  animation-play-state: paused;
+
+  will-change: transform;
+}
+
+.scroll-reveal--visible .trusted-partner .partner-track {
+  animation-play-state: running;
+}
+
+/* Second row opposite direction */
+
+.partner-track-reverse {
+  animation-name: partnerSlideRight;
+  animation-duration: 46s;
+}
+
+/* =========================================
+   PARTNER GROUP
+========================================= */
+
+.partner-group {
+  display: flex;
+  align-items: center;
+
+  gap: 22px;
+
+  padding-right: 22px;
+
+  flex-shrink: 0;
+}
+
+/* =========================================
+   PARTNER CARD
+========================================= */
+
+.partner-card {
+  width: 220px;
+  height: 92px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 25px;
+  background: #ffffff;
+  border: 1px solid #e4f2ee;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(20, 60, 45, 0.025);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  cursor: pointer;
+}
+
+/* Logo images */
+
+.partner-card img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: contain;
+}
+
+/* Hover */
+
+.partner-card:hover {
+  transform: translateY(-5px);
+  border-color: #ef9871;
+  box-shadow: 0 10px 25px rgba(20, 60, 45, 0.08);
+}
+
+/* =========================================
+   ANIMATION
+========================================= */
+
+/* First row moves left */
+
+@keyframes partnerSlideLeft {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-20%);
+  }
+}
+
+/* Second row moves right */
+
+@keyframes partnerSlideRight {
+  from {
+    transform: translateX(-20%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Pause animation on hover */
+
+.partner-marquee:hover .partner-track {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .trusted-partner {
+    padding: 120px 0 120px;
+  }
+
+  .trusted-heading {
+    margin-bottom: 55px;
+  }
+
+  .trusted-title {
+    font-size: 30px;
+  }
+
+  .partner-card {
+    width: 245px;
+    height: 100px;
+  }
+
+  .partner-group {
+    gap: 26px;
+    padding-right: 26px;
+  }
+
+  .trusted-slider {
+    gap: 22px;
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .trusted-partner {
+    padding: 60px 0 70px;
+  }
+
+  .trusted-heading {
+    margin-bottom: 40px;
+  }
+
+  .trusted-title {
+    font-size: 38px;
+  }
+
+  .trusted-description {
+    font-size: 15px;
+  }
+
+  .partner-card {
+    width: 195px;
+    height: 82px;
+
+    padding: 15px 22px;
+  }
+
+  .partner-group {
+    gap: 18px;
+    padding-right: 18px;
+  }
+
+  .trusted-slider {
+    gap: 16px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .trusted-partner {
+    padding: 100px 0 65px;
+    margin-top: 130px;
+  }
+
+  .trusted-heading {
+    margin-bottom: 35px;
+  }
+
+  .trusted-title {
+    font-size: clamp(28px, 4vw, 36px);
+    letter-spacing: -1px;
+  }
+
+  .trusted-description {
+    font-size: 15px;
+    max-width: 600px;
+  }
+
+  .partner-card {
+    width: 175px;
+    height: 76px;
+
+    padding: 13px 18px;
+  }
+
+  .partner-group {
+    gap: 15px;
+    padding-right: 15px;
+  }
+
+  .trusted-slider {
+    gap: 15px;
+  }
+
+  .partner-track {
+    animation-duration: 35s;
+  }
+
+  .partner-track-reverse {
+    animation-duration: 39s;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .trusted-partner {
+    padding: 45px 0 50px;
+  }
+
+  .trusted-heading {
+    padding: 0 20px;
+    margin-bottom: 30px;
+  }
+
+  .trusted-label {
+    gap: 8px;
+    margin-bottom: 15px;
+  }
+
+  .label-line {
+    width: 23px;
+  }
+
+  .label-text {
+    font-size: 10px;
+    padding: 7px 11px;
+  }
+
+  .trusted-title {
+    font-size: clamp(25px, 6vw, 32px);
+
+    line-height: 1.25;
+
+    letter-spacing: -0.8px;
+  }
+
+  .trusted-title::after {
+    width: 85px;
+    height: 4px;
+
+    right: 12%;
+    bottom: -7px;
+  }
+
+  .trusted-description {
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin-top: 17px;
+  }
+
+  .trusted-slider {
+    gap: 12px;
+  }
+
+  .partner-card {
+    width: 150px;
+    height: 68px;
+
+    padding: 12px 15px;
+
+    border-radius: 9px;
+  }
+
+  .partner-group {
+    gap: 12px;
+    padding-right: 12px;
+  }
+
+  .partner-track {
+    animation-duration: 32s;
+  }
+
+  .partner-track-reverse {
+    animation-duration: 36s;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .trusted-heading {
+    padding: 0 17px;
+    margin-bottom: 27px;
+  }
+
+  .trusted-title {
+    font-size: 25px;
+  }
+
+  .trusted-description {
+    font-size: 12px;
+  }
+
+  .partner-card {
+    width: 130px;
+    height: 62px;
+
+    padding: 10px 12px;
+  }
+
+  .partner-group {
+    gap: 10px;
+    padding-right: 10px;
+  }
+
+  .trusted-slider {
+    gap: 10px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-track {
+    animation: none;
+    transform: none;
+  }
+
+  .partner-card {
+    transition: none;
+  }
+}
+
+/* .banner-shape {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  z-index: 5;
+  display: block;
+  width: 100%;
+  height: clamp(58px, 8vw, 150px);
+  object-fit: fill;
+  object-position: center bottom;
+  pointer-events: none;
+} */
+
+@media (max-width: 767px) {
+  .trusted-partner {
+    margin-top: 80px !important;
+    padding: 70px 0 45px !important;
+  }
+}

@@ -1,0 +1,124 @@
+.breadcrumb {
+  width: 100%;
+  overflow: hidden;
+  padding: 0 24px;
+  background: #f9faff url(/src/assets/breadcrumb-banner-new.png);
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  height: 550px;
+}
+
+.breadcrumb__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 1774px;
+  height: 100%;
+  min-height: 360px;
+  margin: 0 auto;
+}
+
+.breadcrumb__content {
+  padding: 36px 0;
+}
+
+.breadcrumb__eyebrow {
+  margin: 0 0 12px;
+  color: #ef9871;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.breadcrumb__title {
+  margin: 0;
+  color: #101015;
+  font-size: clamp(52px, 7vw, 60px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.breadcrumb__list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #526477;
+  font-size: 16px;
+}
+
+.breadcrumb__item a {
+  color: #102c47;
+  text-decoration: none;
+}
+
+.breadcrumb__item a:hover {
+  color: #ef9871;
+}
+
+.breadcrumb__item[aria-current="page"] {
+  color: #00a729;
+}
+
+.breadcrumb__separator {
+  color: #102c47;
+}
+
+.breadcrumb__visual {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.breadcrumb__visual img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+@media (max-width: 600px) {
+  .breadcrumb {
+    padding: 0 18px;
+  }
+
+  .breadcrumb__inner {
+    grid-template-columns: 1fr;
+    gap: 0;
+    min-height: auto;
+  }
+
+  .breadcrumb__content {
+    padding: 32px 0 12px;
+  }
+
+  .breadcrumb__title {
+    font-size: clamp(48px, 13vw, 68px);
+    letter-spacing: -1.5px;
+  }
+
+  .breadcrumb__list {
+    margin-top: 20px;
+  }
+
+  .breadcrumb__visual {
+    align-self: end;
+    max-height: 250px;
+  }
+
+  .breadcrumb__visual img {
+    width: min(100%, 340px);
+    max-height: 250px;
+  }
+}

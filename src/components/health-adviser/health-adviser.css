@@ -1,0 +1,1001 @@
+/* ==========================================
+   CHOICEY HEALTH ADVISER SECTION
+========================================== */
+
+.health-adviser {
+  --ha-orange: #f36b38;
+  --ha-peach: #ff9a70;
+  --ha-green: #37c978;
+  --ha-navy: #102c47;
+  --ha-text: #52647c;
+
+  position: relative;
+  width: 100%;
+
+  padding: 100px 40px;
+
+  overflow: hidden;
+
+  background-color: #ffffff;
+
+  font-family: inherit;
+
+  isolation: isolate;
+}
+
+/* ==========================================
+   BACKGROUND IMAGE PLACEHOLDER
+========================================== */
+
+.health-adviser__background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("../../assets/minimal-mint.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  pointer-events: none;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.health-adviser__container {
+  position: relative;
+
+  width: 100%;
+  max-width: 1720px;
+
+  margin: 0 auto;
+}
+
+.health-adviser__layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.82fr)
+    minmax(0, 1.16fr)
+    minmax(0, 0.72fr);
+  align-items: center;
+  gap: 45px;
+  min-height: 620px;
+  /* padding: 55px 45px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(190, 239, 220, 0.65);
+  border-radius: 50px;
+  box-shadow: 0 15px 55px rgba(26, 72, 56, 0.045); */
+}
+
+.scroll-reveal--visible .health-adviser__left {
+  animation: health-adviser-slide-in-left 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.scroll-reveal--visible .health-adviser__form {
+  animation: health-adviser-form-flip 800ms cubic-bezier(0.22, 1, 0.36, 1) 850ms both;
+}
+
+.scroll-reveal--visible .health-adviser__contact {
+  animation: health-adviser-slide-in-right 800ms cubic-bezier(0.22, 1, 0.36, 1) 1700ms both;
+}
+
+@keyframes health-adviser-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes health-adviser-form-flip {
+  from {
+    opacity: 0;
+    transform: rotateY(-80deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotateY(0);
+  }
+}
+
+@keyframes health-adviser-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ==========================================
+   LEFT SIDE
+========================================== */
+
+.health-adviser__left {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  height: 100%;
+  min-width: 0;
+}
+
+.health-adviser__intro h2 {
+  margin: 0 0 22px;
+
+  color: var(--ha-navy);
+
+  font-size: clamp(38px, 3.2vw, 64px);
+
+  line-height: 1.08;
+
+  font-weight: 800;
+
+  letter-spacing: -2px;
+}
+
+.health-adviser__intro h2 span {
+  display: block;
+
+  color: var(--ha-orange);
+}
+
+.health-adviser__intro p {
+  max-width: 470px;
+
+  margin: 0;
+
+  color: var(--ha-text);
+
+  font-size: 19px;
+
+  line-height: 1.7;
+
+  font-weight: 400;
+}
+
+/* ==========================================
+   LEFT ILLUSTRATION PLACEHOLDER
+========================================== */
+
+.health-adviser__illustration {
+  position: relative;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  width: 100%;
+
+  min-height: 310px;
+
+  margin-top: 30px;
+
+  overflow: hidden;
+
+  background: transparent;
+}
+
+/* Add your transparent PNG image here */
+
+.health-adviser__illustration-img {
+  display: block;
+
+  width: 100%;
+  max-width: 490px;
+
+  height: auto;
+
+  max-height: 390px;
+
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* ==========================================
+   CENTER FORM CARD
+========================================== */
+
+.health-adviser__form-wrapper {
+  width: 100%;
+  min-width: 0;
+  perspective: 1200px;
+}
+
+.health-adviser__form {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+
+  padding: 35px;
+
+  gap: 15px;
+
+  background: #ffffff;
+
+  border-radius: 38px;
+
+  box-shadow: 0 15px 45px rgba(27, 53, 69, 0.075);
+}
+
+/* ==========================================
+   FORM FIELDS
+========================================== */
+
+.health-adviser__field {
+  position: relative;
+
+  width: 100%;
+}
+
+.health-adviser__field input,
+.health-adviser__field select,
+.health-adviser__field textarea {
+  display: block;
+
+  width: 100%;
+
+  min-height: 53px;
+
+  padding: 13px 20px;
+
+  border: 1.5px solid #d8dee5;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #ffffff;
+
+  color: var(--ha-navy);
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  font-weight: 400;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.health-adviser__field input::placeholder,
+.health-adviser__field textarea::placeholder {
+  color: #81909f;
+  opacity: 1;
+}
+
+.health-adviser__field input:focus,
+.health-adviser__field select:focus,
+.health-adviser__field textarea:focus {
+  border-color: var(--ha-green);
+
+  box-shadow: 0 0 0 3px rgba(55, 201, 120, 0.1);
+}
+
+.health-adviser__field select {
+  appearance: none;
+  -webkit-appearance: none;
+
+  cursor: pointer;
+
+  padding-right: 45px;
+}
+
+.health-adviser__select-icon {
+  position: absolute;
+
+  top: 50%;
+  right: 17px;
+
+  transform: translateY(-50%);
+
+  display: flex;
+
+  width: 20px;
+  height: 20px;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--ha-navy);
+
+  pointer-events: none;
+}
+
+.health-adviser__select-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.health-adviser__field-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 15px;
+}
+
+.health-adviser__field textarea {
+  min-height: 145px;
+
+  resize: vertical;
+
+  line-height: 1.6;
+}
+
+/* ==========================================
+   RECAPTCHA NOTICE
+========================================== */
+
+.health-adviser__recaptcha {
+  margin: 0;
+
+  color: #718198;
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+/* ==========================================
+   SUBMIT BUTTON
+========================================== */
+
+.health-adviser__submit {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  width: fit-content;
+
+  min-width: 185px;
+
+  min-height: 60px;
+
+  padding: 15px 30px;
+
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: linear-gradient(110deg, #ff982f, #f45132);
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 17px;
+
+  font-weight: 800;
+
+  text-transform: capitalize;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.health-adviser__submit svg {
+  width: 22px;
+  height: 22px;
+
+  transition: transform 0.3s ease;
+}
+
+.health-adviser__submit:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(243, 107, 56, 0.25);
+}
+
+.health-adviser__submit:hover svg {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   RIGHT CONTACT SECTION
+========================================== */
+
+.health-adviser__contact {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 35px;
+
+  width: 100%;
+
+  min-width: 0;
+}
+
+.health-adviser__contact-card {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 25px;
+
+  padding: 30px 26px;
+
+  border-radius: 35px;
+
+  transition: transform 0.3s ease;
+}
+
+.health-adviser__contact-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Green Call Card */
+
+.health-adviser__contact-card--green {
+  background: linear-gradient(120deg, #eefaf3, #f3fcf7);
+}
+
+/* Peach Hours Card */
+
+.health-adviser__contact-card--peach {
+  background: linear-gradient(120deg, #fff5ec, #fff8f1);
+}
+
+/* ==========================================
+   CONTACT ICONS
+========================================== */
+
+.health-adviser__contact-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 70px;
+  height: 70px;
+
+  flex-shrink: 0;
+
+  border-radius: 20px;
+
+  background: var(--ha-green);
+
+  color: #ffffff;
+}
+
+.health-adviser__contact-card--peach .health-adviser__contact-icon {
+  background: #ffa15f;
+}
+
+.health-adviser__contact-icon svg {
+  width: 34px;
+  height: 34px;
+}
+
+/* ==========================================
+   CONTACT CONTENT
+========================================== */
+
+.health-adviser__contact-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.health-adviser__contact-content h3 {
+  margin: 0 0 12px;
+
+  color: var(--ha-navy);
+
+  font-size: 23px;
+
+  line-height: 1.3;
+
+  font-weight: 800;
+}
+
+.health-adviser__contact-content > a {
+  display: inline-block;
+
+  color: var(--ha-orange);
+
+  font-size: clamp(19px, 1.5vw, 28px);
+
+  line-height: 1.3;
+
+  font-weight: 800;
+
+  text-decoration: none;
+}
+
+.health-adviser__hours {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.health-adviser__hours p {
+  margin: 0;
+
+  color: var(--ha-navy);
+
+  font-size: 15px;
+
+  line-height: 1.55;
+
+  font-weight: 400;
+}
+
+.health-adviser__hours strong {
+  font-weight: 700;
+}
+
+/* ==========================================
+   LARGE DESKTOP - 1600px+
+========================================== */
+
+@media (min-width: 1600px) {
+  .health-adviser {
+    padding: 50px 55px;
+  }
+
+  .health-adviser__container {
+    max-width: 1800px;
+  }
+
+  .health-adviser__layout {
+    min-height: 700px;
+
+    padding: 65px 60px;
+
+    gap: 55px;
+
+    border-radius: 55px;
+  }
+
+  .health-adviser__intro h2 {
+    font-size: 68px;
+  }
+
+  .health-adviser__intro p {
+    font-size: 21px;
+  }
+
+  .health-adviser__illustration {
+    min-height: 380px;
+  }
+
+  .health-adviser__illustration-img {
+    max-height: 450px;
+  }
+
+  .health-adviser__form {
+    padding: 40px;
+
+    gap: 17px;
+
+    border-radius: 42px;
+  }
+
+  .health-adviser__field input,
+  .health-adviser__field select {
+    min-height: 60px;
+
+    font-size: 17px;
+  }
+
+  .health-adviser__field textarea {
+    min-height: 165px;
+
+    font-size: 17px;
+  }
+
+  .health-adviser__contact {
+    gap: 40px;
+  }
+
+  .health-adviser__contact-card {
+    padding: 35px 30px;
+
+    gap: 30px;
+
+    border-radius: 40px;
+  }
+
+  .health-adviser__contact-icon {
+    width: 78px;
+    height: 78px;
+  }
+
+  .health-adviser__contact-content h3 {
+    font-size: 26px;
+  }
+
+  .health-adviser__hours p {
+    font-size: 17px;
+  }
+}
+
+/* ==========================================
+   LAPTOP - 1200px TO 1399px
+========================================== */
+
+@media (max-width: 1399px) {
+  .health-adviser {
+    padding: 80px 25px;
+  }
+
+  .health-adviser__layout {
+    grid-template-columns:
+      minmax(0, 0.78fr)
+      minmax(0, 1.2fr)
+      minmax(0, 0.78fr);
+
+    gap: 25px;
+
+    padding: 40px 30px;
+
+    min-height: 560px;
+  }
+
+  .health-adviser__intro h2 {
+    font-size: clamp(34px, 3vw, 48px);
+  }
+
+  .health-adviser__intro p {
+    font-size: 16px;
+  }
+
+  .health-adviser__form {
+    padding: 25px;
+
+    border-radius: 30px;
+  }
+
+  .health-adviser__contact-card {
+    padding: 23px 18px;
+
+    gap: 15px;
+
+    border-radius: 27px;
+  }
+
+  .health-adviser__contact-icon {
+    width: 55px;
+    height: 55px;
+
+    border-radius: 16px;
+  }
+
+  .health-adviser__contact-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .health-adviser__contact-content h3 {
+    font-size: 19px;
+  }
+
+  .health-adviser__hours p {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   TABLET / SMALL LAPTOP
+========================================== */
+
+@media (max-width: 991px) {
+  .health-adviser {
+    padding: 65px 25px;
+  }
+
+  .health-adviser__layout {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+    padding: 40px;
+
+    border-radius: 35px;
+  }
+
+  .health-adviser__left {
+    grid-column: 1 / -1;
+
+    display: grid;
+
+    grid-template-columns: 1fr 0.8fr;
+
+    align-items: center;
+
+    gap: 20px;
+  }
+
+  .health-adviser__intro h2 {
+    font-size: clamp(35px, 5vw, 50px);
+  }
+
+  .health-adviser__illustration {
+    min-height: 230px;
+
+    margin-top: 0;
+  }
+
+  .health-adviser__illustration-img {
+    max-height: 280px;
+  }
+
+  .health-adviser__form {
+    padding: 25px;
+
+    border-radius: 27px;
+  }
+
+  .health-adviser__contact {
+    gap: 20px;
+  }
+
+  .health-adviser__contact-card {
+    flex-direction: column;
+
+    gap: 15px;
+
+    padding: 25px;
+
+    border-radius: 25px;
+  }
+
+  .health-adviser__contact-content > a {
+    font-size: 22px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+  .health-adviser {
+    padding: 50px 18px;
+  }
+
+  .health-adviser__layout {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 30px;
+
+    padding: 25px 18px;
+
+    min-height: auto;
+
+    border-radius: 25px;
+  }
+
+  /* Left Side */
+
+  .health-adviser__left {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 15px;
+
+    text-align: center;
+  }
+
+  .health-adviser__intro {
+    width: 100%;
+  }
+
+  .health-adviser__intro h2 {
+    font-size: clamp(34px, 8vw, 43px);
+
+    line-height: 1.13;
+
+    letter-spacing: -1.2px;
+
+    margin-bottom: 15px;
+  }
+
+  .health-adviser__intro p {
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  .health-adviser__illustration {
+    width: 100%;
+
+    max-width: 390px;
+
+    min-height: 230px;
+
+    margin-top: 5px;
+  }
+
+  .health-adviser__illustration-img {
+    max-height: 280px;
+  }
+
+  /* Form */
+
+  .health-adviser__form-wrapper {
+    width: 100%;
+  }
+
+  .health-adviser__form {
+    padding: 22px 17px;
+
+    gap: 13px;
+
+    border-radius: 23px;
+  }
+
+  .health-adviser__field input,
+  .health-adviser__field select {
+    min-height: 49px;
+
+    padding: 12px 14px;
+
+    font-size: 14px;
+
+    border-radius: 9px;
+  }
+
+  .health-adviser__field textarea {
+    min-height: 120px;
+
+    padding: 13px 14px;
+
+    font-size: 14px;
+  }
+
+  .health-adviser__field-row {
+    gap: 10px;
+  }
+
+  .health-adviser__recaptcha {
+    font-size: 10px;
+  }
+
+  .health-adviser__submit {
+    width: 100%;
+
+    min-height: 52px;
+
+    font-size: 15px;
+  }
+
+  /* Contact */
+
+  .health-adviser__contact {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .health-adviser__contact-card {
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 17px;
+
+    padding: 20px;
+
+    border-radius: 22px;
+  }
+
+  .health-adviser__contact-icon {
+    width: 53px;
+    height: 53px;
+
+    border-radius: 15px;
+  }
+
+  .health-adviser__contact-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .health-adviser__contact-content h3 {
+    font-size: 18px;
+
+    margin-bottom: 7px;
+  }
+
+  .health-adviser__contact-content > a {
+    font-size: 21px;
+  }
+
+  .health-adviser__hours {
+    gap: 5px;
+  }
+
+  .health-adviser__hours p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 420px) {
+  .health-adviser {
+    padding: 40px 12px;
+  }
+
+  .health-adviser__layout {
+    padding: 22px 13px;
+
+    gap: 25px;
+  }
+
+  .health-adviser__intro h2 {
+    font-size: 33px;
+  }
+
+  .health-adviser__intro p {
+    font-size: 13px;
+  }
+
+  .health-adviser__field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .health-adviser__contact-card {
+    padding: 17px 14px;
+  }
+
+  .health-adviser__contact-content > a {
+    font-size: 19px;
+  }
+
+  .health-adviser__hours p {
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .health-adviser *,
+  .health-adviser *::before,
+  .health-adviser *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .scroll-reveal--visible .health-adviser__left,
+  .scroll-reveal--visible .health-adviser__form,
+  .scroll-reveal--visible .health-adviser__contact {
+    animation: none;
+  }
+}

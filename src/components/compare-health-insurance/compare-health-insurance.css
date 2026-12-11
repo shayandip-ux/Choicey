@@ -1,0 +1,563 @@
+/* =========================================
+   COMPARE HEALTH INSURANCE
+========================================= */
+
+.compare-health {
+  position: relative;
+  width: 100%;
+  padding: 100px 5%;
+  background: #ffffff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.compare-health *,
+.compare-health *::before,
+.compare-health *::after {
+  box-sizing: border-box;
+}
+
+.compare-health__container {
+  width: 100%;
+  max-width: 1650px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.scroll-reveal--visible .compare-health__content {
+  animation: compare-content-slide-in-left 850ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.scroll-reveal--visible .compare-health__visual {
+  animation: compare-visual-slide-in-right 850ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.compare-health__label,
+.compare-health__title,
+.compare-health__description,
+.compare-health__benefit,
+.compare-health__button {
+  opacity: 0;
+  translate: 0 24px;
+}
+
+.scroll-reveal--visible .compare-health__label,
+.scroll-reveal--visible .compare-health__title,
+.scroll-reveal--visible .compare-health__description,
+.scroll-reveal--visible .compare-health__benefit,
+.scroll-reveal--visible .compare-health__button {
+  opacity: 1;
+  translate: 0 0;
+  transition:
+    opacity 700ms ease var(--compare-entry-delay, 0ms),
+    translate 700ms cubic-bezier(0.22, 1, 0.36, 1) var(--compare-entry-delay, 0ms),
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.compare-health__label {
+  --compare-entry-delay: 0ms;
+}
+
+.compare-health__title {
+  --compare-entry-delay: 120ms;
+}
+
+.compare-health__description {
+  --compare-entry-delay: 240ms;
+}
+
+.compare-health__benefit:nth-child(1) {
+  --compare-entry-delay: 360ms;
+}
+
+.compare-health__benefit:nth-child(2) {
+  --compare-entry-delay: 480ms;
+}
+
+.compare-health__benefit:nth-child(3) {
+  --compare-entry-delay: 600ms;
+}
+
+.compare-health__benefit:nth-child(4) {
+  --compare-entry-delay: 720ms;
+}
+
+.compare-health__benefit:nth-child(5) {
+  --compare-entry-delay: 840ms;
+}
+
+.compare-health__benefit:nth-child(6) {
+  --compare-entry-delay: 960ms;
+}
+
+.compare-health__benefit:nth-child(7) {
+  --compare-entry-delay: 1080ms;
+}
+
+.compare-health__benefit:nth-child(8) {
+  --compare-entry-delay: 1200ms;
+}
+
+.compare-health__button {
+  --compare-entry-delay: 1320ms;
+}
+
+@keyframes compare-content-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes compare-visual-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(48px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.compare-health__content {
+  width: 100%;
+  max-width: 850px;
+}
+
+/* LABEL */
+
+.compare-health__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 13px 25px;
+  margin-bottom: 24px;
+
+  background: #fff0e9;
+  border-radius: 50px;
+
+  color: #ed744c;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.compare-health__label-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 23px;
+  height: 23px;
+}
+
+.compare-health__label-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* HEADING */
+
+.compare-health__title {
+  margin: 0;
+
+  color: #0b2033;
+  font-size: clamp(42px, 4.2vw, 68px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+}
+
+.compare-health__title span {
+  display: block;
+  color: #f29570;
+}
+
+/* DESCRIPTION */
+
+.compare-health__description {
+  max-width: 790px;
+  margin: 24px 0 30px;
+
+  color: #53616d;
+  font-size: clamp(15px, 1.15vw, 18px);
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.compare-health__benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+
+  width: 100%;
+  margin-bottom: 38px;
+}
+
+.compare-health__benefit {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  min-height: 68px;
+  padding: 13px 17px;
+
+  background: #ffffff;
+  border: 1px solid #edf2ef;
+  border-radius: 16px;
+
+  box-shadow: 0 5px 18px rgba(12, 45, 35, 0.055);
+
+  color: #142437;
+  font-size: clamp(13px, 1vw, 16px);
+  font-weight: 600;
+  line-height: 1.45;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.compare-health__benefit:hover {
+  transform: translateY(-3px);
+  border-color: #ccefdc;
+  box-shadow: 0 10px 25px rgba(12, 45, 35, 0.09);
+}
+
+/* GREEN CHECK ICON */
+
+.compare-health__check {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: #ef9871;
+  border-radius: 50%;
+  color: #ffffff;
+}
+
+.compare-health__check svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* =========================================
+   CTA BUTTON
+========================================= */
+
+.compare-health__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 68px;
+  padding: 17px 40px;
+  background: #ef9871;
+  border: 2px solid #ef9871;
+  border-radius: 50px;
+  color: #ffffff;
+  font-size: clamp(17px, 1.4vw, 23px);
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.compare-health__button svg {
+  width: 25px;
+  height: 25px;
+
+  transition: transform 0.3s ease;
+}
+
+.compare-health__button:hover {
+  background: #078e0c;
+  border-color: #078e0c;
+  color: #ffffff;
+
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(14, 174, 18, 0.2);
+}
+
+.compare-health__button:hover svg {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   RIGHT IMAGE
+========================================= */
+
+.compare-health__visual {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.compare-health__image {
+  display: block;
+
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal--visible .compare-health__content,
+  .scroll-reveal--visible .compare-health__visual {
+    animation: none;
+  }
+
+  .compare-health__label,
+  .compare-health__title,
+  .compare-health__description,
+  .compare-health__benefit,
+  .compare-health__button {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1600px) {
+  .compare-health {
+    padding: 120px 6%;
+  }
+
+  .compare-health__container {
+    gap: 80px;
+  }
+
+  .compare-health__title {
+    font-size: 66px;
+  }
+
+  .compare-health__description {
+    font-size: 17px;
+    text-align: justify;
+  }
+
+  .compare-health__benefit {
+    min-height: 70px;
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .compare-health {
+    padding: 85px 4%;
+  }
+
+  .compare-health__container {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 35px;
+  }
+
+  .compare-health__title {
+    font-size: clamp(38px, 4.3vw, 52px);
+    letter-spacing: -1.8px;
+  }
+
+  .compare-health__description {
+    font-size: 15px;
+  }
+
+  .compare-health__benefit {
+    padding: 12px;
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .compare-health__check {
+    width: 25px;
+    height: 25px;
+  }
+
+  .compare-health__check svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .compare-health {
+    padding: 75px 5%;
+  }
+
+  .compare-health__container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .compare-health__content {
+    max-width: 850px;
+    margin: 0 auto;
+  }
+
+  .compare-health__title {
+    font-size: clamp(40px, 6vw, 58px);
+  }
+
+  .compare-health__description {
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  .compare-health__benefit {
+    font-size: 15px;
+    min-height: 65px;
+  }
+
+  .compare-health__visual {
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .compare-health__image {
+    max-width: 600px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .compare-health {
+    padding: 55px 20px;
+  }
+
+  .compare-health__container {
+    gap: 35px;
+  }
+
+  .compare-health__label {
+    padding: 10px 16px;
+    margin-bottom: 18px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .compare-health__label-icon {
+    width: 19px;
+    height: 19px;
+  }
+
+  .compare-health__title {
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.13;
+    letter-spacing: -1.5px;
+  }
+
+  .compare-health__description {
+    margin: 18px 0 25px;
+    font-size: 14px;
+    line-height: 27px;
+  }
+
+  .compare-health__benefits {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .compare-health__benefit {
+    min-height: 58px;
+    padding: 12px 14px;
+    font-size: 14px;
+    border-radius: 13px;
+  }
+
+  .compare-health__check {
+    width: 25px;
+    height: 25px;
+  }
+
+  .compare-health__button {
+    width: 100%;
+    min-height: 58px;
+    padding: 14px 20px;
+    gap: 12px;
+    font-size: 16px;
+  }
+
+  .compare-health__button svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .compare-health__visual {
+    width: 100%;
+  }
+
+  .compare-health__image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .compare-health {
+    padding: 45px 16px;
+  }
+
+  .compare-health__title {
+    font-size: 32px;
+  }
+
+  .compare-health__benefit {
+    font-size: 13px;
+  }
+
+  .compare-health__button {
+    font-size: 14px;
+  }
+}

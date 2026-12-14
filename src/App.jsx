@@ -5,8 +5,11 @@ import HomePage from "./pages/home/HomePage.jsx";
 import QuizPage from "./pages/quiz/QuizPage.jsx";
 
 function App() {
-  const [isLoading, setIsLoading] = useState(true);
-  const [isLoaderVisible, setIsLoaderVisible] = useState(true);
+  const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
+  const isQuizPage = currentPath === "/quiz";
+  const isHomePage = currentPath === "/";
+  const [isLoading, setIsLoading] = useState(isHomePage);
+  const [isLoaderVisible, setIsLoaderVisible] = useState(isHomePage);
   const [loadProgress, setLoadProgress] = useState(0);
   const previousBodyOverflow = useRef("");
 
@@ -19,6 +22,8 @@ function App() {
   }, []);
 
   useEffect(() => {
+    if (!isHomePage) return;
+
     const originalBodyOverflow = document.body.style.overflow;
     previousBodyOverflow.current = originalBodyOverflow;
     let hasFinishedLoading = false;
@@ -92,20 +97,19 @@ function App() {
       removeListeners.forEach((removeListener) => removeListener());
       document.body.style.overflow = originalBodyOverflow;
     };
-  }, []);
-
-  const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
-  const isQuizPage = currentPath === "/quiz";
+  }, [isHomePage]);
 
   return (
     <>
-      <PageLoader
-        isVisible={isLoaderVisible}
-        progress={loadProgress}
-        onProgressComplete={handleProgressComplete}
-        onComplete={handleLoaderComplete}
-      />
-      <div className={`app-content ${isLoading ? "app-content--loading" : "app-content--ready"}`}>
+      {isHomePage && (
+        <PageLoader
+          isVisible={isLoaderVisible}
+          progress={loadProgress}
+          onProgressComplete={handleProgressComplete}
+          onComplete={handleLoaderComplete}
+        />
+      )}
+      <div className={`app-content ${isLoading ? "app-content--loading" : isHomePage ? "app-content--ready" : ""}`}>
         {isQuizPage ? <QuizPage isLoading={isLoading} /> : <HomePage isLoading={isLoading} />}
       </div>
       {!isQuizPage && <ScrollProgress />}

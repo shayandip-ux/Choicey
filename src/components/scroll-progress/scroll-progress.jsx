@@ -1,5 +1,24 @@
 import { useEffect, useState } from "react";
+import pregnancyIcon from "../../assets/quiz-pregnancy.png";
+import jointReplacementsIcon from "../../assets/quiz-joint-replacements.png";
+import cataractsIcon from "../../assets/quiz-cataracts.png";
+import dialysisIcon from "../../assets/quiz-dialysis.png";
+import weightLossSurgeryIcon from "../../assets/quiz-weight-loss-surgery.png";
+import heartIcon from "../../assets/quiz-heart.png";
+import psychiatricInHospitalIcon from "../../assets/quiz-psychiatric-in-hospital.png";
+import noneOfTheseIcon from "../../assets/quiz-none-of-these.png";
 import "./scroll-progress.css";
+
+const progressIcons = [
+  pregnancyIcon,
+  jointReplacementsIcon,
+  cataractsIcon,
+  dialysisIcon,
+  weightLossSurgeryIcon,
+  heartIcon,
+  psychiatricInHospitalIcon,
+  noneOfTheseIcon,
+];
 
 function ScrollProgress() {
   const [progress, setProgress] = useState(0);
@@ -20,7 +39,7 @@ function ScrollProgress() {
         const nextProgress = isAtPageBottom
           ? 100
           : scrollableHeight > 0
-            ? Math.floor((window.scrollY / scrollableHeight) * 100)
+            ? (window.scrollY / scrollableHeight) * 100
             : 0;
 
         setProgress(Math.min(100, Math.max(0, nextProgress)));
@@ -42,6 +61,8 @@ function ScrollProgress() {
       }
     };
   }, []);
+
+  const iconIndex = Math.min(progressIcons.length - 1, Math.floor(progress / (100 / progressIcons.length)));
 
   if (!hasScrolled) {
     return null;
@@ -68,10 +89,10 @@ function ScrollProgress() {
         aria-label="Page scroll progress"
         aria-valuemin={0}
         aria-valuemax={100}
-        aria-valuenow={progress}
+        aria-valuenow={Math.floor(progress)}
         style={{ "--scroll-progress": `${progress}%` }}
       >
-        <span>{progress}%</span>
+        <img className="scroll-progress__icon" src={progressIcons[iconIndex]} alt="" />
       </div>
     </>
   );

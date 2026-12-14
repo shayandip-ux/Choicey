@@ -57,11 +57,11 @@
   content: "";
 }
 
-.scroll-progress span {
+.scroll-progress__icon {
   position: relative;
-  color: #071d30;
-  font-size: 13px;
-  font-weight: 700;
+  width: calc(100% - 16px);
+  aspect-ratio: 1;
+  object-fit: contain;
 }
 
 @keyframes scroll-progress-appear {

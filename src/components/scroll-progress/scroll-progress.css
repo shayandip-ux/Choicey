@@ -8,7 +8,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: conic-gradient(#00a729 var(--scroll-progress), #e2eee7 0);
+  background: conic-gradient(#ef9871 var(--scroll-progress), #e2eee7 0);
   box-shadow: 0 5px 18px rgba(7, 29, 48, 0.18);
   animation: scroll-progress-appear 180ms ease-out;
 }

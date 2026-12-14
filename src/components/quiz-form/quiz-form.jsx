@@ -13,10 +13,10 @@ const quizSteps = [
     type: "single",
     autoAdvance: true,
     options: [
-      { label: "Myself", image: "/images/quiz/myself.png" },
-      { label: "My partner and I", image: "/images/quiz/partner.png" },
-      { label: "My family", image: "/images/quiz/family.png" },
-      { label: "Single parent family", image: "/images/quiz/single-parent.png" },
+      { label: "Myself", image: "src/assets/quiz-myself.png" },
+      { label: "My partner and I", image: "src/assets/quiz-partner.png" },
+      { label: "My family", image: "src/assets/quiz-family.png" },
+      { label: "Single parent family", image: "src/assets/quiz-single-parent.png" },
     ],
   },
   {
@@ -25,9 +25,9 @@ const quizSteps = [
     type: "single",
     autoAdvance: true,
     options: [
-      { label: "Hospital + Extras", image: "/images/quiz/hospital-extras.png" },
-      { label: "Hospital only", image: "/images/quiz/hospital.png" },
-      { label: "Extras only", image: "/images/quiz/extras.png" },
+      { label: "Hospital + Extras", image: "src/assets/quiz-hospital-shield.png" },
+      { label: "Hospital only", image: "src/assets/quiz-flast-vector.png" },
+      { label: "Extras only", image: "src/assets/quiz-extras.png" },
     ],
   },
   {
@@ -36,14 +36,14 @@ const quizSteps = [
     description: "These specific categories often require a top level of hospital cover, which is the most costly.",
     type: "multiple",
     options: [
-      { label: "Pregnancy", image: "/images/quiz/pregnancy.png" },
-      { label: "Joint Replacements", image: "/images/quiz/joint-replacements.png" },
-      { label: "Cataracts", image: "/images/quiz/cataracts.png" },
-      { label: "Dialysis", image: "/images/quiz/dialysis.png" },
-      { label: "Weight Loss Surgery", image: "/images/quiz/weight-loss.png" },
-      { label: "Heart", image: "/images/quiz/heart.png" },
-      { label: "Psychiatric In-Hospital", image: "/images/quiz/psychiatric.png" },
-      { label: "None of these", image: "/images/quiz/none.png", none: true },
+      { label: "Pregnancy", image: "src/assets/quiz-pregnancy.png" },
+      { label: "Joint Replacements", image: "src/assets/quiz-joint-replacements.png" },
+      { label: "Cataracts", image: "src/assets/quiz-cataracts.png" },
+      { label: "Dialysis", image: "src/assets/quiz-dialysis.png" },
+      { label: "Weight Loss Surgery", image: "src/assets/quiz-weight-loss-surgery.png" },
+      { label: "Heart", image: "src/assets/quiz-heart.png" },
+      { label: "Psychiatric In-Hospital", image: "src/assets/quiz-psychiatric-in-hospital.png" },
+      { label: "None of these", image: "src/assets/quiz-none-of-these.png", none: true },
     ],
   },
   {
@@ -51,14 +51,14 @@ const quizSteps = [
     title: "Which extras do you require cover for?",
     type: "multiple",
     options: [
-      { label: "General Dental", image: "/images/quiz/general-dental.png" },
-      { label: "Major Dental", image: "/images/quiz/major-dental.png" },
-      { label: "Optical", image: "/images/quiz/optical.png" },
-      { label: "Physiotherapy", image: "/images/quiz/physiotherapy.png" },
-      { label: "Chiropractic", image: "/images/quiz/chiropractic.png" },
-      { label: "Massage", image: "/images/quiz/massage.png" },
-      { label: "Podiatry", image: "/images/quiz/podiatry.png" },
-      { label: "Other", image: "/images/quiz/other.png" },
+      { label: "General Dental", image: "src/assets/quiz-general-dental.png" },
+      { label: "Major Dental", image: "src/assets/quiz-major-dental.png" },
+      { label: "Optical", image: "src/assets/quiz-optical.png" },
+      { label: "Physiotherapy", image: "src/assets/quiz-physiotherapy.png" },
+      { label: "Chiropractic", image: "src/assets/quiz-chiropractic.png" },
+      { label: "Massage", image: "src/assets/quiz-massage.png" },
+      { label: "Podiatry", image: "src/assets/quiz-podiatry.png" },
+      { label: "Other", image: "src/assets/quiz-other.png" },
     ],
   },
   {
@@ -67,8 +67,8 @@ const quizSteps = [
     type: "single",
     autoAdvance: true,
     options: [
-      { label: "Yes", image: "/images/quiz/yes.png" },
-      { label: "No", image: "/images/quiz/no.png" },
+      { label: "Yes", image: "src/assets/quiz-green-checkmark.png" },
+      { label: "No", image: "src/assets/quiz-handheld.png" },
     ],
   },
   {
@@ -89,14 +89,14 @@ const quizSteps = [
     type: "single",
     autoAdvance: true,
     options: [
-      { label: "ACT", image: "/images/quiz/act.png" },
-      { label: "New South Wales", image: "/images/quiz/nsw.png" },
-      { label: "Victoria", image: "/images/quiz/victoria.png" },
-      { label: "Queensland", image: "/images/quiz/queensland.png" },
-      { label: "South Australia", image: "/images/quiz/south-australia.png" },
-      { label: "Western Australia", image: "/images/quiz/western-australia.png" },
-      { label: "Tasmania", image: "/images/quiz/tasmania.png" },
-      { label: "Northern Territory", image: "/images/quiz/northern-territory.png" },
+      { label: "ACT", image: "src/assets/new-act.png" },
+      { label: "New South Wales", image: "src/assets/new-south-wales.png" },
+      { label: "Victoria", image: "src/assets/new-victoria.png" },
+      { label: "Queensland", image: "src/assets/new-queensland.png" },
+      { label: "South Australia", image: "src/assets/new-south-australia.png" },
+      { label: "Western Australia", image: "src/assets/new-western-australia.png" },
+      { label: "Tasmania", image: "src/assets/new-tasmania.png" },
+      { label: "Northern Territory", image: "src/assets/new-northern-territory.png" },
     ],
   },
 ];
@@ -265,8 +265,6 @@ export default function QuizForm({ onSendOtp, onVerifyOtp, onSubmit }) {
 
           return Math.min(previous + 1, quizSteps.length);
         });
-
-        scrollToTop();
       }, 300);
     }
   };
